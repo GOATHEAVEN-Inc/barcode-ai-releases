@@ -2,17 +2,17 @@
   "version": "0.1.42",
   "files": [
     {
-      "url": "https://github.com/GOATHEAVEN-Inc/cariro-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.zip",
+      "url": "https://github.com/GOATHEAVEN-Inc/barcode-ai-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.zip",
       "sha512": "nZgN196zKyPv+XAXQF49aMHTyQ9mNq/Hv0IzDZ9CBuVWMq+17lt6apj3ZYZUyMpNktYAg7v7rvJ3UzGGW+ev5A==",
       "size": 826787478
     },
     {
-      "url": "https://github.com/GOATHEAVEN-Inc/cariro-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.dmg",
+      "url": "https://github.com/GOATHEAVEN-Inc/barcode-ai-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.dmg",
       "sha512": "BTvRDiSibYO3mK30Fe5aDyjw8MP9SMwZ2KSBYyO2pulDgtLxQBi0+EPvskPY/NsgFsFVwotm3OLpOWz+WYNenA==",
       "size": 873076344
     }
   ],
-  "path": "https://github.com/GOATHEAVEN-Inc/cariro-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.zip",
+  "path": "https://github.com/GOATHEAVEN-Inc/barcode-ai-releases/releases/download/v0.1.42/CARIRO-0.1.42-arm64.zip",
   "sha512": "nZgN196zKyPv+XAXQF49aMHTyQ9mNq/Hv0IzDZ9CBuVWMq+17lt6apj3ZYZUyMpNktYAg7v7rvJ3UzGGW+ev5A==",
   "releaseDate": "2026-11-20T09:21:41.230Z"
 }

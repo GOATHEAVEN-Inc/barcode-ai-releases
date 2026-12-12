@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<title>카리로에게 맡기기</title>
+<title>바코드 AI에게 맡기기</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <style>
@@ -66,12 +66,12 @@
 <main>
   <header>
     <img src="../assets/favicon.svg" alt="">
-    <h1>카리로에게 맡기기</h1>
+    <h1>바코드 AI에게 맡기기</h1>
   </header>
 
   <section id="unpaired" class="card empty" hidden>
-    <h2>맥의 카리로와 아직 연결되지 않았어요</h2>
-    <p>맥에서 카리로 › 설정 › 폰에서 맡기기를 켜고, 나온 QR 을 이 폰 카메라로 찍어 주세요.</p>
+    <h2>맥의 바코드 AI와 아직 연결되지 않았어요</h2>
+    <p>맥에서 바코드 AI › 설정 › 폰에서 맡기기를 켜고, 나온 QR 을 이 폰 카메라로 찍어 주세요.</p>
   </section>
 
   <div id="paired" hidden>
@@ -85,7 +85,7 @@
         <textarea id="goal" maxlength="500" placeholder="예: 쿠팡에서 생수 2L 12개 찾아서 장바구니까지 담아 줘" required></textarea>
       </div>
       <div class="row">
-        <label for="site">시작할 사이트(비워 두면 카리로가 골라요)</label>
+        <label for="site">시작할 사이트(비워 두면 바코드 AI가 골라요)</label>
         <input id="site" inputmode="url" autocomplete="off" placeholder="예: coupang.com">
       </div>
       <button id="send" class="primary" type="submit">맡기기</button>
@@ -148,7 +148,7 @@
       const cmd = await res.json().catch(() => ({}))
       if (cmd.status === 'done' || cmd.status === 'failed') return cmd.result || { ok: false, detail: '결과가 비어 있어요.' }
     }
-    throw new Error('맥이 응답하지 않아요. 맥과 카리로가 켜져 있는지 확인해 주세요.')
+    throw new Error('맥이 응답하지 않아요. 맥과 바코드 AI가 켜져 있는지 확인해 주세요.')
   }
 
   let online = false
@@ -166,7 +166,7 @@
       const me = list.find((d) => d.device_id === pair.device)
       online = Boolean(me && me.online && !me.disabled)
       $('dot').className = online ? 'dot on' : 'dot'
-      $('deviceText').textContent = me ? (online ? `${me.name || '맥'} · 연결됨` : `${me.name || '맥'} · 꺼져 있거나 카리로가 닫혀 있어요`) : '맥을 찾지 못했어요. 맥에서 QR 을 다시 찍어 주세요.'
+      $('deviceText').textContent = me ? (online ? `${me.name || '맥'} · 연결됨` : `${me.name || '맥'} · 꺼져 있거나 바코드 AI가 닫혀 있어요`) : '맥을 찾지 못했어요. 맥에서 QR 을 다시 찍어 주세요.'
     } catch {
       $('deviceText').textContent = '인터넷 연결을 확인해 주세요.'
     }
@@ -234,7 +234,7 @@
     $('formError').hidden = true
     await checkDevice()
     if (!online) {
-      $('formError').textContent = '맥이 꺼져 있거나 카리로가 닫혀 있어요. 켜 둔 뒤 다시 맡겨 주세요.'
+      $('formError').textContent = '맥이 꺼져 있거나 바코드 AI가 닫혀 있어요. 켜 둔 뒤 다시 맡겨 주세요.'
       $('formError').hidden = false
       return
     }
